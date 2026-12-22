@@ -187,6 +187,8 @@
 npx skills add alchaincyf/zhangxuefeng-skill
 ```
 
+> **唯一来源**：只认GitHub上的`alchaincyf/zhangxuefeng-skill`。其他账号下的同名skill不是我发布的，内容我没有核对过。
+
 通用 CLI 安装器（[vercel-labs/skills](https://github.com/vercel-labs/skills)，支持 55+ runtime）会自动识别当前 runtime 并把 skill 放到正确目录。需要指定 runtime 时加 `-a claude-code` / `-a codex` / `-a cursor` / `-a openclaw` 等参数。
 
 ### 方式二：手动安装
